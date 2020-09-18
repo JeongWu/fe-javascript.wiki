@@ -6,7 +6,7 @@
   - [Overview](https://github.com/JeongWu/fe-javascript/wiki/ES6)
   - [Template Literals](https://github.com/JeongWu/fe-javascript/wiki/ES6)
 - [4차 스터디]
-  - Promise
+  - [Promise](https://github.com/JeongWu/fe-javascript/wiki/Promise)
   - arrow-function, class
 - [5차 스터디]
   - async-await
