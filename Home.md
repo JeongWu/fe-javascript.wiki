@@ -1,5 +1,3 @@
-# Home
-
 - [1차 스터디] javascript
   - 타입과 변수, 함수
 - [2차 스터디] javascript
