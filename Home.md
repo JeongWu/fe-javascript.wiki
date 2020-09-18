@@ -1,0 +1,32 @@
+# Home
+
+- [1차 스터디] javascript
+  - 타입과 변수, 함수
+- [2차 스터디] javascript
+  - 스코프, 이벤트
+- [3차 스터디] ES6
+  - Overview
+  - Template Literals
+- [4차 스터디]
+  - Promise
+  - arrow-function, class
+- [5차 스터디]
+  - async-await
+  - React 기본
+- [6차 스터디]
+  - React hooks
+- [7차 스터디]
+  - Handle DOM in React(ref, portal, context)
+  - javascript pattern
+- [스터디 추가 내용]
+  - 추가
+- [프로젝트]
+  - React 사고방식
+  - component 설계
+  - mock server
+  - 프로젝트 state
+  - 컴포넌트 2차 설계
+  - 프로젝트 중간 진행상황 및 참고사항
+  - 프로젝트 3차설계
+  - API 필요 시나리오
+  - Test Code
