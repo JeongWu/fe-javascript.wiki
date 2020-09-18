@@ -1,5 +1,5 @@
 - [1차 스터디] javascript
-  - 타입과 변수, 함수
+  - [타입과 변수, 함수](https://github.com/JeongWu/fe-javascript/wiki/%ED%83%80%EC%9E%85%EA%B3%BC-%EB%B3%80%EC%88%98,-%ED%95%A8%EC%88%98)
 - [2차 스터디] javascript
   - 스코프, 이벤트
 - [3차 스터디] ES6
