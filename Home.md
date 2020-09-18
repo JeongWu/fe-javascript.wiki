@@ -3,8 +3,8 @@
 - [2차 스터디] javascript
   - [스코프, 이벤트](https://github.com/JeongWu/fe-javascript/wiki/%EC%8A%A4%EC%BD%94%ED%94%84,-%EC%9D%B4%EB%B2%A4%ED%8A%B8)
 - [3차 스터디] ES6
-  - Overview
-  - Template Literals
+  - [Overview](https://github.com/JeongWu/fe-javascript/wiki/ES6)
+  - [Template Literals](https://github.com/JeongWu/fe-javascript/wiki/ES6)
 - [4차 스터디]
   - Promise
   - arrow-function, class
