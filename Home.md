@@ -1,7 +1,7 @@
 - [1차 스터디] javascript
   - [타입과 변수, 함수](https://github.com/JeongWu/fe-javascript/wiki/%ED%83%80%EC%9E%85%EA%B3%BC-%EB%B3%80%EC%88%98,-%ED%95%A8%EC%88%98)
 - [2차 스터디] javascript
-  - 스코프, 이벤트
+  - [스코프, 이벤트](https://github.com/JeongWu/fe-javascript/wiki/%EC%8A%A4%EC%BD%94%ED%94%84,-%EC%9D%B4%EB%B2%A4%ED%8A%B8)
 - [3차 스터디] ES6
   - Overview
   - Template Literals
