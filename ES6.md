@@ -104,3 +104,86 @@ lyrics; //['head','shoulders','knees','and','toes']
 ``` [a,b,...iterableObj]=[1,2,3,4,5]; ```
 
 
+
+# Template Literals
+literal: 코드 상에서 데이터를 표현하는 방식
+## template literals
+- backtick(`) 사용
+- $와 {}를 이용하여 표현식 넣을 수 있음   
+```
+var a=5;
+var b=10;
+"Fifteen is "+(a+b)+" and\nnot "+(2*a+b)+"."; //ES5
+
+`Fifteen is ${a+b} and
+not ${2 * a + b}.`    //ES6
+```
+
+# let const
+## let
+- 선언과 동시에 임의의 값으로 초기화 가능 but 재선언은 불가    
+```
+let a=1;
+a=2; //재할당은 가능
+let a=4;//불가
+```
+- 블록 유효 범위를 갖는 지역 변수   
+```
+if(true){
+  var a=10;
+} 
+a;  //10
+
+if(true){
+  let a=10;
+} 
+a;  //ReferenceError undefined
+
+console.log(b); //undefined이지만 error 발생 x
+var b='test';
+console.log(c);//undefined error발생
+let c='test';
+
+var b;
+console.log(b); //undefined
+b='test';
+console.log(c);
+let c='test'; //undefined error발생
+
+```
+## const
+재할당 재선언 불가-> 선언과 동시에 값 할당해줘야함.   
+```
+const arr=[];
+arr.push(4);
+arr=arr.concat([5,6]);//재할당이됨 오류
+```
+# Destructuring assignment
+## 구조 분해 할당
+배열이나 객체의 속성을 해체하여 그 값을 개별 변수에 담을 수 있게 하는 표현식
+- 배열 구조 분해 할당   
+```
+var foo=["one","two","three"];
+var[a,b,c]=foo;
+console.log(a);  //"one"
+console.log(b);  //"two"
+console.log(c);  //"three"
+
+var a,b,rest;
+[a,b]=[10,20];
+console.log(a,b);  //10 20
+
+[a,b,...rest]=[10,20,30,40,50];
+console.log(a,b); //10,20
+console.log(rest); //[30,40,50]
+```
+- 객체 구조 분해 할당   
+```
+var o={p:42, q:true};
+var {p,q}=o;
+console.log(p,q) //42, true
+
+let {a,b,...rest}={a:10,b:20,c:30,d:40};
+console.log(a,b);  //10, 20
+console.log(rest);  //{c:30, d:40}
+```
