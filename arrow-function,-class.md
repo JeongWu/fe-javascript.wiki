@@ -114,5 +114,138 @@ console.log(array.some(n => n > 4)); // false,
 //(6) [0, 1, 6, 34, 89, 100]
 ```
 
+# Classes
+## 1. 클래스
+- 기본 방식   
+```
+function Item(title='no name') {
+    this._title = title;
+}
+Item.prototype = {
+    getTitle: function() {
+        return this._title;
+    },
+    setTitle: function(title) {
+        this._title = title;
+    }
+}
+const item = new Item();
+console.log(item.getTitle());
+// no name
+item.setTitle('new title');
+console.log(item.getTitle());
+// new title
 
+```
+- Es6 class 이용 방식   
+```
+class Item {
+    constructor(title='no name') {
+        this._title = title;
+    }
+    get title() {
+        return this._title;
+    }
+    set title(title) {
+        this._title = title;
+    }
+}
+const item = new Item();
+console.log(item.title);
+// no name
+item.title = 'new title';
+console.log(item.title);
+// new title
 
+```
+
+## 2. class의 body
+### constructor 생성자   
+: 객체 생성과 초기화
+  - super 키워드로 부모 클래스의 constructor 호출 가능
+### prototype method
+  - getter, setter method   
+```
+class Rectangle {
+    constructor(height, width) {
+        this.height = height;
+        this.width = width;
+    }
+    // Getter
+    get area() {
+        return this.calcArea();
+    }
+    // Method
+    calcArea() {
+        return this.height * this.width;
+    }
+}
+const square = new Rectangle(10,10);
+console.log(square.area);
+// 100
+```
+### static method   
+클래스의 인스턴스화 없이 호출 가능
+
+# Module
+일정한 기능을 수행하기 위한 코드의 집합
+## export import
+### export
+외부 접근이 가능한 변수 및 함수, 클래스를 지정
+- named exports: 여러값을 export 하는데 유용   
+```
+// module "lib.js"
+export function cube(x) {
+    return x * x * x;
+}
+
+const foo = Math.PI + Math.SQRT2;
+export { foo };
+export foo; //unexpected token error
+export {cube};
+//export { cube, foo }; //중괄호를 이용해 한번에 export 가능
+
+// main.js
+import {cube, foo} from 'lib.js';
+console.log(cube(3)); // 27
+
+```
+- default exports: 스크립트 당 하나   
+```
+// "lib.js"
+let cube = function cube(x) {
+return x * x * x;
+}
+export default cube;
+
+// main.js
+import cube from './lib';
+console.log(cube(3)); // 27
+
+```
+- 둘 다   
+```
+// module "lib.js"
+export default function cube(x) {
+    return x * x * x;
+}
+
+const foo = Math.PI + Math.SQRT2;
+export { foo };
+export const bar='baba'
+
+// main.js
+import cube, {bae, foo} from 'lib.js';
+
+```
+### import
+export한 함수, 클래스 등을 가져올 수 있다.
+- 구문   
+```
+import { range, Point, RADIAN } from './utils/util'; //default export가 아닐때
+import Point from './utils/Point'; //default export일 때
+```
+- alias   
+```import { RADIAN as RAD } from './utils/util'; ```
+- 모듈 namespace 객체   
+``` impmort * as util from './utils/util'; ```
