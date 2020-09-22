@@ -143,7 +143,7 @@ containerDOM,
 ```
 ## ReactDOMServer
 - renderToStrint()
-### React Event Handlnf
+### React Event Handling
 - addEverntListner() / removeEventListener() 사용할 필요 없음
 - string이 아닌 실제 function 전달   
 ``` 
