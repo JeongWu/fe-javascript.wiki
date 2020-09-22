@@ -119,6 +119,44 @@ const ThemedButton = () => {
 export default App;
 
 ```
+# Error Boundaries
+Error: React App 전체를 unmount
+## class component   
+```
+class ErrorBoundary extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = { hasError: false };
+  }
+
+  static getDerivedStateFromError(error) {
+    // Update state so the next render will show the fallback UI.
+    return { hasError: true };
+  }
+
+  componentDidCatch(error, info) {
+    // You can also log the error to an error reporting service
+    logErrorToMyService(error, info);
+  }
+
+  render() {
+    if (this.state.hasError) {
+      // You can render any custom fallback UI
+      return <h1>Something went wrong.</h1>;
+    }
+
+    return this.props.children;
+  }
+}
+<ErrorBoundary>
+  <MyWidget />
+</ErrorBoundary>
+```
+
+# React 방식으로 사고하기
+- Mock 준비
+- 화면을 나눠서 컴포넌트 만들기
+- 정적(static) 버전 만들기
 
 
 
