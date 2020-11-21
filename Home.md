@@ -14,10 +14,10 @@
 - [6차 스터디]
   - React hooks
 - [7차 스터디]
-  - Handle DOM in React(ref, portal, context)
-  - javascript pattern
+  - [Handle DOM in React(ref, portal, context)](https://github.com/JeongWu/fe-javascript/wiki/Handle-DOM-in-React)
+  - [javascript pattern](https://github.com/JeongWu/fe-javascript/wiki/javascript-pattern)
 - [스터디 추가 내용]
-  - 추가
+  - [추가](https://github.com/JeongWu/fe-javascript/wiki/%EC%B6%94%EA%B0%80)
 - [프로젝트]
   - React 사고방식
   - component 설계
