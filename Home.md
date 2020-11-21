@@ -7,10 +7,10 @@
   - [Template Literals](https://github.com/JeongWu/fe-javascript/wiki/ES6)
 - [4차 스터디]
   - [Promise](https://github.com/JeongWu/fe-javascript/wiki/Promise)
-  - arrow-function, class
+  - [arrow-function, class](https://github.com/JeongWu/fe-javascript/wiki/arrow-function,-class)
 - [5차 스터디]
-  - async-await
-  - React 기본
+  - [async-await](https://github.com/JeongWu/fe-javascript/wiki/async-await)
+  - [React 기본](https://github.com/JeongWu/fe-javascript/wiki/React-%EA%B8%B0%EB%B3%B8)
 - [6차 스터디]
   - React hooks
 - [7차 스터디]
